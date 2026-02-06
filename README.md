@@ -119,4 +119,3 @@ This project strengthened my skills in **Excel analytics, dashboard design, and 
 
 Special thanks to **Luke Barousse** for the guidance and learning resources that inspired this project. If you're interested in Excel, SQL, or data analytics, I highly recommend checking out his work.
 
-=FILTER(J2#,(NOT(ISNUMBER(SEARCH("and",J2#))+ISNUMBER(SEARCH(",",J2#))))*(J2#<>0))
